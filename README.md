@@ -1,24 +1,38 @@
+<!--
+  Mahesh Reddy — GitHub Profile README
+  Portfolio: https://mahesh-portfolio-tau-neon.vercel.app/
+-->
+
 <div align="center">
 
-# Hi, I'm Sunny 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Mahesh%20Reddy&fontSize=68&fontAlignY=38&color=0:111827,50:4338ca,100:7c3aed&fontColor=ffffff&animation=twinkling&desc=Backend%20%7C%20Systems%20%7C%20Open%20Source&descSize=20&descAlignY=58" alt="Mahesh Reddy — Backend, Systems, and Open Source" />
 
-### Backend & Systems Engineer | Open-Source Contributor
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-Mahesh%20Reddy-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mahesh-portfolio-tau-neon.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Sunny--200-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sunny-200)
-[![Profile Views](https://komarev.com/ghpvc/?username=Sunny-200&style=for-the-badge&color=blueviolet)](https://github.com/Sunny-200)
+[![Profile Views](https://komarev.com/ghpvc/?username=Sunny-200&style=for-the-badge&color=7C3AED)](https://github.com/Sunny-200)
 
-I build reliable systems, improve developer tooling, and contribute to open-source projects.
+**Software engineer who turns complex problems into reliable, elegant systems.**
 
 </div>
 
-## 🚀 About Me
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" /> About Me
 
-- 🔧 Interested in **systems programming, backend engineering, and infrastructure**
-- 🌱 Currently improving my skills in Go, Rust, PostgreSQL, Linux, and distributed systems
-- 🤝 Open to contributing to meaningful open-source projects
-- ⚡ I enjoy solving bugs, optimizing workflows, and learning how systems work
+```text
+Mahesh Reddy
+├── interests: Backend Engineering, Systems Programming, Infrastructure
+├── currently: Building robust services and improving open-source tooling
+├── languages: Go, Rust, SQL, Shell
+├── platform: Linux, Docker, PostgreSQL
+└── mindset: Learn deeply • Build carefully • Share openly
+```
 
-## 🛠️ Tech Stack
+- 🔧 I design and improve reliable backend and infrastructure systems.
+- 🧠 I enjoy understanding low-level behavior and building maintainable solutions.
+- 🌍 I contribute to open-source projects and learn through real-world engineering.
+- 🚀 Exploring distributed systems, databases, developer tooling, and observability.
+- 🎯 Actively seeking opportunities to create meaningful software impact.
+
+## ⚡ Technology Arsenal
 
 <div align="center">
 
@@ -31,43 +45,63 @@ I build reliable systems, improve developer tooling, and contribute to open-sour
 
 </div>
 
-## 📊 GitHub Dashboard
+## 🌐 Featured Portfolio
+
+<table>
+  <tr>
+    <td width="100%">
+      <h3>Mahesh Reddy — Developer Portfolio</h3>
+      <p>A showcase of my projects, engineering work, and technical journey.</p>
+      <a href="https://mahesh-portfolio-tau-neon.vercel.app/"><strong>Explore my portfolio →</strong></a>
+    </td>
+  </tr>
+</table>
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sunny-200&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Sunny-200 GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunny-200&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sunny-200&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="Mahesh Reddy GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunny-200&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Mahesh Reddy most used languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sunny-200&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sunny-200&theme=tokyonight&hide_border=true" alt="Mahesh Reddy GitHub streak" />
 
 </div>
 
-## 🌟 Open-Source Highlights
+## 🌟 Open-Source Interests
 
-- 🔨 Contributing fixes and improvements to **Warewulf**
-- 🧩 Working with PostgreSQL search and indexing in **ParadeDB**
-- 📦 Interested in infrastructure, observability, and developer experience
+<div align="center">
 
-## 🤝 Recent Contributions
+| Systems & Infrastructure | Data & Databases | Developer Experience |
+|:---:|:---:|:---:|
+| Linux internals | PostgreSQL | CLI tooling |
+| Backend services | Search & indexing | Build workflows |
+| Containers | Query optimization | Automation |
+| Performance | Reliability | Maintainable code |
 
-- Fixed unset IP address rendering in `wwctl node list`
-- Updated overlay file creation to respect the process umask
-- Improved PostgreSQL `ltree` documentation and deprecation guidance
+</div>
+
+I’m particularly interested in work where careful engineering improves **performance, correctness, operability, or developer productivity**.
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sunny-200&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sunny-200&theme=tokyo-night&hide_border=true&area=true&custom_title=Mahesh's%20Contribution%20Graph" alt="Mahesh Reddy contribution activity" />
 
 </div>
 
-## 📫 Let's Connect
+## 🤝 Let's Connect
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Follow-Sunny--200-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sunny-200)
+[![Portfolio](https://img.shields.io/badge/View_My_Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://mahesh-portfolio-tau-neon.vercel.app/)
+[![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sunny-200)
 
-**Thanks for visiting my profile!** ⭐
+<br>
+
+**Thanks for stopping by — let's build something remarkable.** 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:111827,50:4338ca,100:7c3aed" alt="Footer" />
 
 </div>
